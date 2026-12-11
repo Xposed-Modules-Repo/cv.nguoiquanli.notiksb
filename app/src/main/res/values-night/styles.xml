@@ -1,6 +1,0 @@
-<resources>
-    <style name="NotikTheme" parent="Theme.Material3Expressive.DynamicColors.DayNight.NoActionBar">
-        <item name="android:windowActionModeOverlay">true</item>
-        <item name="android:windowLightStatusBar">false</item>
-    </style>
-</resources>
