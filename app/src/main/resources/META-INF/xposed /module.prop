@@ -1,0 +1,4 @@
+name=Notik SB
+description=Customize Statusbar and Notification for OneUI.
+minApiVersion=101
+targetApiVersion=102
